@@ -526,6 +526,10 @@ img {
   padding-top: 0;
 }
 
+.work-category[hidden] {
+  display: none;
+}
+
 .work-category {
   margin-top: clamp(56px, 7vw, 108px);
   border-top: 1px solid var(--line);

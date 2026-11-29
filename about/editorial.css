@@ -1,0 +1,100 @@
+@font-face {
+  font-family: "Portfolio Barlow";
+  src: url("./fonts/BarlowSemiCondensed-Light.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Portfolio Manrope";
+  src: url("./fonts/Manrope-Variable.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+.about-editorial {
+  font-family: "Portfolio Manrope", "Avenir Next", Avenir, sans-serif;
+  font-weight: 300;
+}
+
+.about-reference.content-width {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 510px);
+  align-items: start;
+  gap: 76px;
+  max-width: 980px;
+  padding-top: 104px;
+  padding-bottom: 104px;
+}
+
+.about-reference-identity h1 {
+  margin: -7px 0 0;
+  color: #252929;
+  font-family: "Portfolio Barlow", "Arial Narrow", sans-serif;
+  font-size: 80px;
+  font-weight: 300;
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+.about-reference-copy > p {
+  margin: 0 0 22px;
+  color: var(--copy);
+  font-family: "Avenir Next", Avenir, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0;
+  scroll-margin-top: 104px;
+}
+
+.about-reference-copy p a {
+  text-decoration: underline;
+  text-decoration-color: #b9c1bd;
+  text-underline-offset: 3px;
+}
+
+.about-reference-copy p a:hover { color: #17181b; text-decoration-color: currentColor; }
+.about-reference-name { margin-top: 24px; }
+.about-reference-name h2 { margin: 0; font-size: 24px; font-weight: 350; line-height: 1.3; letter-spacing: 0; }
+.about-reference-name p { margin: 8px 0 0; color: #555c5d; font-size: 14px; font-weight: 300; line-height: 1.6; }
+.about-reference-name p.about-reference-location { margin-top: 14px; color: #737a79; }
+.about-reference-name a { display: inline-flex; align-items: center; gap: 14px; min-height: 44px; margin-top: 6px; font-size: 14px; text-underline-offset: 4px; }
+.about-reference-name a:hover { text-decoration: underline; }
+.about-reference-photo { max-width: 280px; margin: 36px 0 0; scroll-margin-top: 104px; }
+.about-reference-photo img { display: block; width: 100%; height: auto; }
+.about-reference-photo figcaption { margin-top: 10px; color: #737a79; font-size: 11px; line-height: 1.5; }
+.about-reference-links { display: flex; flex-wrap: wrap; gap: 20px 30px; margin-top: 32px; }
+.about-reference-links a { display: inline-flex; gap: 12px; border-bottom: 1px solid #c8ceca; padding: 8px 0; font-size: 13px; }
+.about-reference-contact { padding: 72px 0 52px; background: #2d2d2d; color: #fff; }
+.about-reference-contact > .content-width { max-width: 980px; }
+.about-reference-contact h2 { margin: 0; font-family: "Portfolio Barlow", "Arial Narrow", sans-serif; font-size: 38px; font-weight: 300; line-height: 1.15; text-transform: uppercase; letter-spacing: 0; }
+.about-reference-contact p { max-width: 610px; margin: 20px 0 0; color: #c7c9c7; font-size: 16px; font-weight: 300; line-height: 1.55; }
+.about-reference-contact-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 24px; margin-top: 30px; }
+.about-reference-contact-actions a { display: inline-flex; align-items: center; gap: 12px; min-height: 48px; font-size: 14px; }
+.about-reference-contact-actions .about-reference-button { justify-content: center; min-width: 140px; padding: 12px 26px; background: #fff; color: #272927; }
+.about-reference-button:hover { background: #e3e7e3; }
+.about-reference-contact a:focus-visible { outline: 2px solid #fff; outline-offset: 5px; }
+.about-reference a:focus-visible { outline: 2px solid #50645d; outline-offset: 5px; }
+.about-editorial .site-footer { border: 0; background: #2d2d2d; color: #b6bbb7; }
+.about-editorial .site-footer a { color: #f2f3f1; font-weight: 350; }
+
+@media (max-width: 900px) {
+  .about-reference.content-width { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 44px; padding-top: 76px; }
+  .about-reference-identity h1 { font-size: 64px; }
+}
+
+@media (max-width: 620px) {
+  .about-reference.content-width { grid-template-columns: minmax(0, 1fr); gap: 30px; padding-top: 44px; padding-bottom: 64px; }
+  .about-reference-identity h1 { margin: 0; font-size: 52px; }
+  .about-reference-copy > p { font-size: 15px; line-height: 1.6; }
+  .about-reference-name { margin-top: 24px; }
+  .about-reference-photo { max-width: 280px; scroll-margin-top: 88px; }
+  .about-reference-contact { padding: 48px 0 36px; }
+  .about-reference-contact h2 { font-size: 32px; }
+  .about-reference-contact p { font-size: 15px; }
+  .about-reference-contact-actions { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .about-editorial .site-footer div { flex-wrap: wrap; }
+}
