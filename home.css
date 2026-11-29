@@ -1221,6 +1221,32 @@ img {
   font-size: 13px;
 }
 
+.contact-direct-links {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.contact-grid .contact-direct-links .contact-email {
+  margin-top: 0;
+}
+
+.contact-direct-links .contact-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 32px;
+  border-bottom: 1px solid var(--ink);
+  font-size: 13px;
+}
+
+.contact-direct-links .contact-location {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
 .site-footer {
   display: flex;
   justify-content: space-between;
